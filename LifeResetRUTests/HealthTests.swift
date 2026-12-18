@@ -86,7 +86,7 @@ final class HealthTests: XCTestCase {
 
     // MARK: - Разбор отчёта Alarmy
 
-    func testAlarmyParserReadsStages() {
+    func testAlarmyParserReadsStages() throws {
         let text = """
         Awake time: 25m
         Deep sleep: 1h 20m
@@ -94,35 +94,41 @@ final class HealthTests: XCTestCase {
         Light sleep: 3h 30m
         """
         let result = AlarmyReportParser.parse(text)
-        XCTAssertEqual(XCTUnwrap(result.stages[.awake]), 25, accuracy: 0.001)
-        XCTAssertEqual(XCTUnwrap(result.stages[.deep]), 80, accuracy: 0.001)
-        XCTAssertEqual(XCTUnwrap(result.stages[.rem]), 45, accuracy: 0.001)
-        XCTAssertEqual(XCTUnwrap(result.stages[.core]), 210, accuracy: 0.001)
+        let awake = try XCTUnwrap(result.stages[.awake])
+        let deep = try XCTUnwrap(result.stages[.deep])
+        let rem = try XCTUnwrap(result.stages[.rem])
+        let core = try XCTUnwrap(result.stages[.core])
+        XCTAssertEqual(awake, 25, accuracy: 0.001)
+        XCTAssertEqual(deep, 80, accuracy: 0.001)
+        XCTAssertEqual(rem, 45, accuracy: 0.001)
+        XCTAssertEqual(core, 210, accuracy: 0.001)
         XCTAssertTrue(result.hasData)
     }
 
-    func testAlarmyParserReadsQualityAndTotal() {
+    func testAlarmyParserReadsQualityAndTotal() throws {
         let text = """
         Sleep Quality Score 82
         Total sleep: 7h 15m
         """
         let result = AlarmyReportParser.parse(text)
+        let total = try XCTUnwrap(result.totalSleepMinutes)
         XCTAssertEqual(result.qualityScore, 82)
-        XCTAssertEqual(XCTUnwrap(result.totalSleepMinutes), 435, accuracy: 0.001)
+        XCTAssertEqual(total, 435, accuracy: 0.001)
     }
 
-    func testAlarmyParserIgnoresUnknownLines() {
+    func testAlarmyParserIgnoresUnknownLines() throws {
         let text = """
         Some unknown line
         Deep sleep: 40m
         Another unknown line
         """
         let result = AlarmyReportParser.parse(text)
-        XCTAssertEqual(XCTUnwrap(result.stages[.deep]), 40, accuracy: 0.001)
+        let deep = try XCTUnwrap(result.stages[.deep])
+        XCTAssertEqual(deep, 40, accuracy: 0.001)
         XCTAssertEqual(result.unrecognizedLines.count, 2)
     }
 
-    func testAlarmyParserRejectsRussianLines() {
+    func testAlarmyParserRejectsRussianLines() throws {
         let text = """
         Сон так себе
         Deep sleep: 40m
@@ -130,7 +136,8 @@ final class HealthTests: XCTestCase {
         let result = AlarmyReportParser.parse(text)
         // Русская строка не попадает в qualityScore и отбрасывается явно.
         XCTAssertNil(result.qualityScore)
-        XCTAssertEqual(XCTUnwrap(result.stages[.deep]), 40, accuracy: 0.001)
+        let deep = try XCTUnwrap(result.stages[.deep])
+        XCTAssertEqual(deep, 40, accuracy: 0.001)
         XCTAssertTrue(result.hasUnsupportedLanguage)
         XCTAssertEqual(result.unsupportedLanguageLines.count, 1)
         XCTAssertFalse(result.unrecognizedLines.contains("Сон так себе"))
