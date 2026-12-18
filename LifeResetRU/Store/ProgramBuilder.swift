@@ -25,14 +25,14 @@ enum ProgramBuilder {
         now: Date = Date()
     ) -> Result {
         let newProgram = ProgramGenerator.generate(profile: profile, habits: habits, startDate: startDate)
-        let oldCompletions = Dictionary(
-            oldQuests.filter { $0.completed }.map { ($0.habitId, $0.day) },
-            uniquingKeysWith: { first, _ in first }
+        // Ключ — строка, потому что кортеж (UUID, Int) не является Hashable.
+        let oldCompletions = Set(
+            oldQuests.filter { $0.completed }.map { "\($0.habitId.uuidString)-\($0.day)" }
         )
         var newQuests = ProgramGenerator.makeQuests(program: newProgram, habits: habits)
         for index in newQuests.indices {
-            let key = (newQuests[index].habitId, newQuests[index].day)
-            if oldCompletions[key] != nil {
+            let key = "\(newQuests[index].habitId.uuidString)-\(newQuests[index].day)"
+            if oldCompletions.contains(key) {
                 newQuests[index].completed = true
                 newQuests[index].completedDate = now
             }

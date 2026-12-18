@@ -41,12 +41,12 @@ enum Persistence {
             let data = try Data(contentsOf: fileURL)
             let decoder = JSONDecoder()
             decoder.dateDecodingStrategy = .iso8601
-            var save = try decoder.decode(SaveData.self, from: data)
-            if save.schemaVersion < SaveData.currentSchemaVersion {
-                save.migrate()
-                try? save(save)
+            var loaded = try decoder.decode(SaveData.self, from: data)
+            if loaded.schemaVersion < SaveData.currentSchemaVersion {
+                loaded.migrate()
+                try? Persistence.save(loaded)
             }
-            return save
+            return loaded
         } catch {
             // Повреждённый файл не должен ронять приложение: сохраняем копию и начинаем заново.
             let backupURL = directoryURL.appendingPathComponent("lifecycle-corrupted-\(Int(Date().timeIntervalSince1970)).json")

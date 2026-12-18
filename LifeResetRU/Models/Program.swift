@@ -106,11 +106,12 @@ struct Program: Codable, Hashable, Sendable {    // MARK: - Устойчивое
     func day(for date: Date) -> Int? {
         guard let startDate else { return nil }
         let calendar = Calendar.current
-        guard let start = calendar.startOfDay(for: startDate),
-              let current = calendar.startOfDay(for: date) else { return nil }
+        let start = calendar.startOfDay(for: startDate)
+        let current = calendar.startOfDay(for: date)
         let diff = calendar.dateComponents([.day], from: start, to: current).day ?? 0
         let day = diff + 1
-        guard day >= 1, day <= totalProgramDays else { return nil }
+        guard day >= 1, day <= Program.totalProgramDays else { return nil }
         return day
     }
+
 }

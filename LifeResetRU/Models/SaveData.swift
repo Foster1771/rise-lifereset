@@ -124,7 +124,7 @@ struct SaveData: Codable {    // MARK: - Устойчивое к старым с
 
     /// Миграция данных с предыдущих версий схемы.
     mutating func migrate() {
-        guard schemaVersion < currentSchemaVersion else { return }
+        guard schemaVersion < SaveData.currentSchemaVersion else { return }
         // v1 → v2: добавлены настройки уведомлений.
         if schemaVersion < 2 {
             settings = AppSettings()
@@ -155,7 +155,7 @@ struct SaveData: Codable {    // MARK: - Устойчивое к старым с
         if schemaVersion < 6 {
             settings.economyMode = false
         }
-        schemaVersion = currentSchemaVersion
+        schemaVersion = SaveData.currentSchemaVersion
     }
 }
 
