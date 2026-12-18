@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  rise-core-linux:
+    name: RiseCore (Linux, swift test)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Swift
+        uses: swift-actions/setup-swift@v2
+        with:
+          swift-version: "5.9"
+
+      - name: Show toolchain
+        run: swift --version
+
+      - name: Подготовить симлинки пакета RiseCore
+        run: python3 Tools/make_rise_core.py
+
+      - name: Собрать RiseCore
+        run: |
+          if ! swift build --package-path RiseCore; then
+            echo "Сборка по симлинкам не удалась — пробуем копии файлов."
+            python3 Tools/make_rise_core.py --copy
+            swift build --package-path RiseCore
+          fi
+
+      - name: Прогнать тесты RiseCore
+        run: swift test --package-path RiseCore
+
+  rise-core-macos:
+    name: RiseCore (macOS, swift test)
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Установить Swift
+        uses: swift-actions/setup-swift@v2
+        with:
+          swift-version: "5.9"
+
+      - name: Подготовить симлинки пакета RiseCore
+        run: python3 Tools/make_rise_core.py
+
+      - name: Прогнать тесты RiseCore
+        run: |
+          if ! swift test --package-path RiseCore; then
+            echo "Тесты по симлинкам не удались — пробуем копии файлов."
+            python3 Tools/make_rise_core.py --copy
+            swift test --package-path RiseCore
+          fi

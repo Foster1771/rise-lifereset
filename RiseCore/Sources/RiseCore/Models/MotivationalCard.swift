@@ -1,0 +1,1 @@
+../../../../LifeResetRU/Models/MotivationalCard.swift

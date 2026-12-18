@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Общий контейнер с приложением. Требует Apple Developer Program.
+	     Подключается только в конфигурации сборки HealthKit.
+	     Без него виджет работает в базовом режиме. -->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>group.ru.lifereset.shared</string>
+	</array>
+</dict>
+</plist>

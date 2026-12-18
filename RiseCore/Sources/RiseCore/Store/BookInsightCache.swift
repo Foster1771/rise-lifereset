@@ -1,0 +1,1 @@
+../../../../LifeResetRU/Store/BookInsightCache.swift

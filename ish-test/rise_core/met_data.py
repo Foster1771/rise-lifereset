@@ -1,0 +1,60 @@
+"""Таблица MET Rise.
+
+Сгенерировано скриптом tools/generate_data.py из
+LifeResetRU/AI/MetCalculator.swift.
+"""
+
+MET_TABLE = [
+    {'key': "sitting quiet", 'title': "Сидеть спокойно", 'met': 1.3, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "walking 2 mph", 'title': "Ходьба 3,2 км/ч", 'met': 2.8, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "walking 3 mph", 'title': "Ходьба 4,8 км/ч", 'met': 3.5, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "walking 4 mph", 'title': "Ходьба 6,4 км/ч (быстрая)", 'met': 3.8, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "walking 4.5 mph", 'title': "Ходьба 7,2 км/ч", 'met': 4.3, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "jogging 8 mph", 'title': "Бег 12,9 км/ч", 'met': 8.3, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "running 8.1 mph", 'title': "Бег 13 км/ч", 'met': 12.9, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "running 9.3 mph", 'title': "Бег 15 км/ч", 'met': 14.6, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "cycling 10 mph", 'title': "Велосипед 16 км/ч", 'met': 6.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "cycling 12 mph", 'title': "Велосипед 19 км/ч", 'met': 8.5, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "swimming leisurely", 'title': "Плавание спокойно", 'met': 8.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "swimming fast", 'title': "Плавание быстро", 'met': 11.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "strength training", 'title': "Силовая тренировка", 'met': 5.0, 'kind': "strength", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "circuit training", 'title': "Круговая тренировка", 'met': 8.0, 'kind': "strength", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "weight lifting", 'title': "Подъём штанги", 'met': 5.0, 'kind': "strength", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "rope skipping", 'title': "Скакалка", 'met': 11.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "jump rope moderate", 'title': "Скакалка (умеренно)", 'met': 9.8, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "yoga", 'title': "Йога", 'met': 2.5, 'kind': "flexibility", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "pilates", 'title': "Пилатес", 'met': 3.0, 'kind': "flexibility", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "stretching", 'title': "Растяжка", 'met': 2.3, 'kind': "flexibility", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "rowing", 'title': "Гребля", 'met': 7.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "elliptical", 'title': "Эллиптический тренажёр", 'met': 5.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "stair climbing", 'title': "Подъём по лестнице", 'met': 8.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "hiking", 'title': "Поход в горы", 'met': 6.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "dancing", 'title': "Танцы", 'met': 5.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "housework", 'title': "Домашняя работа", 'met': 3.3, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "gardening", 'title': "Работа в саду", 'met': 3.8, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "tennis", 'title': "Теннис", 'met': 7.3, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "badminton", 'title': "Бадминтон", 'met': 5.5, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "basketball", 'title': "Баскетбол", 'met': 6.5, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "football", 'title': "Футбол", 'met': 7.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "skating", 'title': "Коньки/ролики", 'met': 5.5, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "skiing", 'title': "Лыжи", 'met': 7.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "hiit", 'title': " HIIT", 'met': 8.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "boxing", 'title': "Бокс", 'met': 7.8, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "martial arts", 'title': "Единоборства", 'met': 5.5, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+    {'key': "climbing", 'title': "Скалолазание", 'met': 8.0, 'kind': "cardio", 'source': "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task"},
+]
+
+SYNONYMS = {
+    "бег": "running 8.1 mph",
+    "пробежка": "running 8.1 mph",
+    "ходьба": "walking 3 mph",
+    "прогулка": "walking 3 mph",
+    "велосипед": "cycling 10 mph",
+    "плавание": "swimming leisurely",
+    "силовая": "strength training",
+    "скакалка": "rope skipping",
+    "йога": "yoga",
+    "растяжка": "stretching",
+    "лестница": "stair climbing",
+    "танцы": "dancing",
+}

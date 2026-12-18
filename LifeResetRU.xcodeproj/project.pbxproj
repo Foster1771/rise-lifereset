@@ -1,0 +1,858 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		D1300B962B01EEE7DCE431D5 /* DeepSeekBookService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A2BF893E3FB999B80082829 /* DeepSeekBookService.swift */; };
+		76348AEF3794A937A431A00E /* DeepSeekCalorieService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 753A521AFFC778E20CF1B26E /* DeepSeekCalorieService.swift */; };
+		707828020484EC9BE922FC67 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99B003EA2486316848514FE6 /* KeychainStore.swift */; };
+		B65FCB6312630BB1DDCCACD7 /* MetCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A182964898777701B5DE5AF2 /* MetCalculator.swift */; };
+		0BB89A2E88BE107D861F7B38 /* SpruConsultService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3CC457CBCDD2A247BC2EF7B /* SpruConsultService.swift */; };
+		069E9372C89EA4A196EA0EF4 /* AppPerformance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B4D6B4AC299E1E2BB530D36 /* AppPerformance.swift */; };
+		156C82C4735EB043DC866E02 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D53F348618376BD66DA741C /* AppRouter.swift */; };
+		791392F4CD5D2C739299DCEA /* LifeResetRUApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 175D030BEBE3E010916456DF /* LifeResetRUApp.swift */; };
+		7127675F968ADAE3FF5A09A0 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3099791AD99CD8D8722D5931 /* RootView.swift */; };
+		74913DC0D5B4012E0C3D2E76 /* CardButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E9397D1A742FC71C67BC18 /* CardButton.swift */; };
+		C841F638D9A14D1997B616C0 /* ChoiceViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72DBBECC0472924B34DE77A4 /* ChoiceViews.swift */; };
+		0EEB516FB1D46DC6AC5CDDD4 /* FormViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9E9C63A2C263B8D685363E1 /* FormViews.swift */; };
+		50B26B959DDFA98D5287284B /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = D448DAA21D22C994C5DEA892 /* PrimaryButton.swift */; };
+		D93A863ECE08F967BD23FF7D /* ProgressRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8778ECDB2B62E1F99BC9302 /* ProgressRing.swift */; };
+		2C0B03F44060F4D7F5F47F14 /* RadarChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1241025133FAE274BB4567A0 /* RadarChartView.swift */; };
+		FB88D28AF39CA98E2D6BBB86 /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00685D359455B87CE6B8382E /* ShareSheet.swift */; };
+		850AE943D925E1F071005F36 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93A6127A0D4B968FB55B2169 /* Theme.swift */; };
+		E36EADD7FB552B862B410F50 /* XPBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92F3611D8AF1D2D141E961E9 /* XPBarView.swift */; };
+		DBB7CB7C17CE9D1E6A2278C2 /* AttributeSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09C2567D39DFA8DCBFEFC659 /* AttributeSystem.swift */; };
+		F09D5791198DB3C1FE779E76 /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47AA8FDF6102D9626C2F50B2 /* GameEngine.swift */; };
+		AB9813801C4893B91D645916 /* HardMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B747362072F5471A4953FB6B /* HardMode.swift */; };
+		9FA268D7CC0C6CD4271D570E /* LevelSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE86B2DAA48EB4D971A28BD4 /* LevelSystem.swift */; };
+		C44AC32ABDF352B2C67EA388 /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20EE8986B0238B9112034248 /* AnalyticsView.swift */; };
+		54AA04713B6E2034677667A2 /* HealthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 943FD8CFB1245A9040E13326 /* HealthView.swift */; };
+		AF3AB767E7E9B8B5D69C9525 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B31A75C0E63AA2BC4C0223B /* HomeView.swift */; };
+		846F04F44D8D3D16943E5F24 /* OnboardingSteps.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA5A684E105F65749A01FC52 /* OnboardingSteps.swift */; };
+		A451C0B9CF262D87A879C47A /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CFE52C1FCD84CAA1504184F /* OnboardingView.swift */; };
+		906F5951DF7F320E98F00A77 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 241A115D855AD9397D31C958 /* ProfileView.swift */; };
+		5A6D5C2A30431E92AC6A365C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF902515E85059824BAA75C /* SettingsView.swift */; };
+		710582BF03539E26F3ACF980 /* BookLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0510A9E643B9562E3E9410 /* BookLibraryView.swift */; };
+		5CC4AD38B3950CD982A234CE /* ToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B854D9A5E382B218F6855378 /* ToolsView.swift */; };
+		6BCE7E939BC5C43C3EAEC671 /* TrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899507C695C35F1E54DE04DF /* TrainingView.swift */; };
+		5FAC5C7204D843891410B794 /* WeekBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE6A58C3C658FFB85D6EBDAF /* WeekBoardView.swift */; };
+		AFD8FB2309C358B816445367 /* AlarmyReportParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FBF7DC674CEBA5AF70BD5AC /* AlarmyReportParser.swift */; };
+		68212083DB86147F93FCFBB1 /* CalorieCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 483B850A4664C5B80AFEE39C /* CalorieCalculator.swift */; };
+		32F9E89D4DDAE3AB99DE18EA /* HealthKitFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3C587AEE968DD1F2DBD59BD /* HealthKitFeature.swift */; };
+		68FE6920D96F687C1511AD39 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 241765C2F1257CDCE659F58A /* HealthKitService.swift */; };
+		192A8F37BAE41E67C9FE7F11 /* HealthModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F787C14B69181472C5D2E191 /* HealthModels.swift */; };
+		86377EFA4ECFDFB84DD81416 /* SleepQualityScorer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4727FF854D8C4291B89C8ED /* SleepQualityScorer.swift */; };
+		7F9EC4AAB65B72321F605688 /* BookCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5687CDA5B3E1A2690470A65 /* BookCatalog.swift */; };
+		26F1604D9A27B102E3ABDCC1 /* ClassicsBooks.swift in Sources */ = {isa = PBXBuildFile; fileRef = E800C4DBD66E708D440E7474 /* ClassicsBooks.swift */; };
+		5287AA066C73274DD9312CE9 /* ClassicsExtra.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C60636A96EA02B1FE5CC04B /* ClassicsExtra.swift */; };
+		F48C1B2F0616E9AB1499ED22 /* EconomyBooks.swift in Sources */ = {isa = PBXBuildFile; fileRef = A458FAFFFB795C8AB15ED0E6 /* EconomyBooks.swift */; };
+		D333687F09E4749A47A657AD /* EconomyExtra.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71235A08E5B2943FE2C5602D /* EconomyExtra.swift */; };
+		AD28196CE9766583433F7E04 /* PhilosophyBooks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 753B9052A8DF0168D1B269D0 /* PhilosophyBooks.swift */; };
+		7ABCC312B83CE6BDA82D9F5C /* PhilosophyExtra.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFEE412300F63BB7AA158664 /* PhilosophyExtra.swift */; };
+		D3221A8C00A8C272C528B922 /* ProductivityBooks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675D66E82BACE6F44DD0B29C /* ProductivityBooks.swift */; };
+		2C961A9BE176CE096F05B869 /* ProductivityExtra.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7DC9E67EAAC6A71DAFBB27C /* ProductivityExtra.swift */; };
+		060902E28658CB7C8F99498B /* PsychologyBooks.swift in Sources */ = {isa = PBXBuildFile; fileRef = C07DF5575EB3E374CB283E5E /* PsychologyBooks.swift */; };
+		4EBF39A60B4B302659C8262A /* PsychologyExtra.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C7E0D03038FA3943FF2E2E /* PsychologyExtra.swift */; };
+		7835C30C8B21FBFF46F6697B /* SelfDevelopmentBooks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E85583CC5187793D70EFA0B /* SelfDevelopmentBooks.swift */; };
+		BC98F086DD01D31B08EFD910 /* ExerciseSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBE5364667F2EFBEF66AB3E8 /* ExerciseSession.swift */; };
+		FB6B1F9BC9DD85D123C76BF4 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8954BC7C47DC229244235BD1 /* GameState.swift */; };
+		2BE06B8BFAD4C7B1218B5F2D /* Habit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A53D822ED2329E1D4C2BDE3 /* Habit.swift */; };
+		93021EE96621FD76540CA362 /* HealthQuestMetric.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BEAB7071A918F237926F053 /* HealthQuestMetric.swift */; };
+		C42FA51198765D76DA41A603 /* JournalEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E2F4826AD872BBFDE9EE078 /* JournalEntry.swift */; };
+		AFA53D961D28EF93D7CB50DF /* MotivationalCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C505309CDA1DB4A2C654724 /* MotivationalCard.swift */; };
+		A12906D66ACE74AAEF207C25 /* Program.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5FDE3B0B1B517B5E8D31A50 /* Program.swift */; };
+		BF2F3E2B8403808FC27A8C20 /* Quest.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0161317BA4EC7590707E571 /* Quest.swift */; };
+		107F17452996CE9B55D43B37 /* QuoteOfDay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43ACBDFF5A187A0FE9126868 /* QuoteOfDay.swift */; };
+		6ADDC380C056EDA7B6455ABA /* SaveData.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDA777405BB045250DE0276F /* SaveData.swift */; };
+		82FF5C222976C57292EB7F51 /* ToolState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F20E1DC04BC7F361F26A518 /* ToolState.swift */; };
+		2D20F4CCD700C5B0C2BB3018 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CE9AC6548302A845439F59D /* UserProfile.swift */; };
+		CDF888B237759F8BD28E9939 /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B2651E907BA9B253FD3EDFF /* ReminderService.swift */; };
+		424B1C008ECF40C4263C9BF5 /* BookInsightCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557256D86432835B17BD8D5E /* BookInsightCache.swift */; };
+		71F97BFCD4BF8B298D0C61A6 /* BookTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF9DE7ED8CEB5C4163A6F84A /* BookTools.swift */; };
+		F3A5D89FDA61CCB3422A8C6E /* HealthTraining.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D095C8608BB608B30FE1FE /* HealthTraining.swift */; };
+		3E15E97DA07D9B13096DEEF2 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5412078A8FA89A4E313089C /* Persistence.swift */; };
+		7EA0055A4B105672FC5A6767 /* ProgramBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A7973AD81575F7E62BE0DE5 /* ProgramBuilder.swift */; };
+		3A534BCCA3234AEF31F145C4 /* ProgramGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D25F79809E30A397C84D4BC2 /* ProgramGenerator.swift */; };
+		B9F4FA30E780E3C4305A38BC /* SeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F5296109049D0E012E90130 /* SeedData.swift */; };
+		42DF2EC649D1BBDBA32F70B0 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5653120B13E17AA98A4F468D /* Store.swift */; };
+		ABF6F5B3B245A61D037FD446 /* LifeResetRUWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48164BF2A023430EE8FF44D9 /* LifeResetRUWidget.swift */; };
+		C638F35F9199F42C1A75C604 /* WidgetSnapshotShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC745C5FBA6B8276B62716C7 /* WidgetSnapshotShared.swift */; };
+		67C7796C11366293B5A8D3C1 /* BookInsightCacheTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 942AB3A38B121DD9224D5503 /* BookInsightCacheTests.swift */; };
+		46C0C7B7F6FE60FF2369D6A6 /* BookLibraryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 401E70E9C1D57D97D642CDF9 /* BookLibraryTests.swift */; };
+		185EA2CCE34B44BC53EBC3C9 /* CalorieProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 261CE72163C2C7BB6A5B0BFB /* CalorieProviderTests.swift */; };
+		B485F27E0BFF080A0FCA400C /* GameEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF2EFC30E89D279BCDE6EA6 /* GameEngineTests.swift */; };
+		2DF94000D6595737A2A6A7A6 /* HealthTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7283DEFCDEF8551EBFE6AC8E /* HealthTests.swift */; };
+		A40A6C6AD5473E5DB63B47EA /* ProgramGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1924D3AED566D72EE5E1728 /* ProgramGeneratorTests.swift */; };
+		1C85BC19A2A18862F8077F7C /* SaveDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B362809742E478044D2BF7F /* SaveDataTests.swift */; };
+		5A2BF893E3FB999B80082829 /* DeepSeekBookService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AI/DeepSeekBookService.swift"; sourceTree = "<group>"; };
+		753A521AFFC778E20CF1B26E /* DeepSeekCalorieService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AI/DeepSeekCalorieService.swift"; sourceTree = "<group>"; };
+		99B003EA2486316848514FE6 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AI/KeychainStore.swift"; sourceTree = "<group>"; };
+		A182964898777701B5DE5AF2 /* MetCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AI/MetCalculator.swift"; sourceTree = "<group>"; };
+		E3CC457CBCDD2A247BC2EF7B /* SpruConsultService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AI/SpruConsultService.swift"; sourceTree = "<group>"; };
+		0B4D6B4AC299E1E2BB530D36 /* AppPerformance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/AppPerformance.swift"; sourceTree = "<group>"; };
+		4D53F348618376BD66DA741C /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/AppRouter.swift"; sourceTree = "<group>"; };
+		175D030BEBE3E010916456DF /* LifeResetRUApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/LifeResetRUApp.swift"; sourceTree = "<group>"; };
+		3099791AD99CD8D8722D5931 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/RootView.swift"; sourceTree = "<group>"; };
+		D4E9397D1A742FC71C67BC18 /* CardButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/CardButton.swift"; sourceTree = "<group>"; };
+		72DBBECC0472924B34DE77A4 /* ChoiceViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/ChoiceViews.swift"; sourceTree = "<group>"; };
+		B9E9C63A2C263B8D685363E1 /* FormViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/FormViews.swift"; sourceTree = "<group>"; };
+		D448DAA21D22C994C5DEA892 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/PrimaryButton.swift"; sourceTree = "<group>"; };
+		E8778ECDB2B62E1F99BC9302 /* ProgressRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/ProgressRing.swift"; sourceTree = "<group>"; };
+		1241025133FAE274BB4567A0 /* RadarChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/RadarChartView.swift"; sourceTree = "<group>"; };
+		00685D359455B87CE6B8382E /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/ShareSheet.swift"; sourceTree = "<group>"; };
+		93A6127A0D4B968FB55B2169 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/Theme.swift"; sourceTree = "<group>"; };
+		92F3611D8AF1D2D141E961E9 /* XPBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/XPBarView.swift"; sourceTree = "<group>"; };
+		09C2567D39DFA8DCBFEFC659 /* AttributeSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Engine/AttributeSystem.swift"; sourceTree = "<group>"; };
+		47AA8FDF6102D9626C2F50B2 /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Engine/GameEngine.swift"; sourceTree = "<group>"; };
+		B747362072F5471A4953FB6B /* HardMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Engine/HardMode.swift"; sourceTree = "<group>"; };
+		CE86B2DAA48EB4D971A28BD4 /* LevelSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Engine/LevelSystem.swift"; sourceTree = "<group>"; };
+		20EE8986B0238B9112034248 /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Analytics/AnalyticsView.swift"; sourceTree = "<group>"; };
+		943FD8CFB1245A9040E13326 /* HealthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Health/HealthView.swift"; sourceTree = "<group>"; };
+		7B31A75C0E63AA2BC4C0223B /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Home/HomeView.swift"; sourceTree = "<group>"; };
+		BA5A684E105F65749A01FC52 /* OnboardingSteps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Onboarding/OnboardingSteps.swift"; sourceTree = "<group>"; };
+		5CFE52C1FCD84CAA1504184F /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Onboarding/OnboardingView.swift"; sourceTree = "<group>"; };
+		241A115D855AD9397D31C958 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Profile/ProfileView.swift"; sourceTree = "<group>"; };
+		EDF902515E85059824BAA75C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Settings/SettingsView.swift"; sourceTree = "<group>"; };
+		FD0510A9E643B9562E3E9410 /* BookLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Tools/BookLibraryView.swift"; sourceTree = "<group>"; };
+		B854D9A5E382B218F6855378 /* ToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Tools/ToolsView.swift"; sourceTree = "<group>"; };
+		899507C695C35F1E54DE04DF /* TrainingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Training/TrainingView.swift"; sourceTree = "<group>"; };
+		BE6A58C3C658FFB85D6EBDAF /* WeekBoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Week/WeekBoardView.swift"; sourceTree = "<group>"; };
+		6FBF7DC674CEBA5AF70BD5AC /* AlarmyReportParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Health/AlarmyReportParser.swift"; sourceTree = "<group>"; };
+		483B850A4664C5B80AFEE39C /* CalorieCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Health/CalorieCalculator.swift"; sourceTree = "<group>"; };
+		C3C587AEE968DD1F2DBD59BD /* HealthKitFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Health/HealthKitFeature.swift"; sourceTree = "<group>"; };
+		241765C2F1257CDCE659F58A /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Health/HealthKitService.swift"; sourceTree = "<group>"; };
+		F787C14B69181472C5D2E191 /* HealthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Health/HealthModels.swift"; sourceTree = "<group>"; };
+		E4727FF854D8C4291B89C8ED /* SleepQualityScorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Health/SleepQualityScorer.swift"; sourceTree = "<group>"; };
+		D5687CDA5B3E1A2690470A65 /* BookCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/BookCatalog.swift"; sourceTree = "<group>"; };
+		E800C4DBD66E708D440E7474 /* ClassicsBooks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Books/ClassicsBooks.swift"; sourceTree = "<group>"; };
+		9C60636A96EA02B1FE5CC04B /* ClassicsExtra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Books/ClassicsExtra.swift"; sourceTree = "<group>"; };
+		A458FAFFFB795C8AB15ED0E6 /* EconomyBooks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Books/EconomyBooks.swift"; sourceTree = "<group>"; };
+		71235A08E5B2943FE2C5602D /* EconomyExtra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Books/EconomyExtra.swift"; sourceTree = "<group>"; };
+		753B9052A8DF0168D1B269D0 /* PhilosophyBooks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Books/PhilosophyBooks.swift"; sourceTree = "<group>"; };
+		AFEE412300F63BB7AA158664 /* PhilosophyExtra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Books/PhilosophyExtra.swift"; sourceTree = "<group>"; };
+		675D66E82BACE6F44DD0B29C /* ProductivityBooks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Books/ProductivityBooks.swift"; sourceTree = "<group>"; };
+		D7DC9E67EAAC6A71DAFBB27C /* ProductivityExtra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Books/ProductivityExtra.swift"; sourceTree = "<group>"; };
+		C07DF5575EB3E374CB283E5E /* PsychologyBooks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Books/PsychologyBooks.swift"; sourceTree = "<group>"; };
+		34C7E0D03038FA3943FF2E2E /* PsychologyExtra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Books/PsychologyExtra.swift"; sourceTree = "<group>"; };
+		1E85583CC5187793D70EFA0B /* SelfDevelopmentBooks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Books/SelfDevelopmentBooks.swift"; sourceTree = "<group>"; };
+		BBE5364667F2EFBEF66AB3E8 /* ExerciseSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/ExerciseSession.swift"; sourceTree = "<group>"; };
+		8954BC7C47DC229244235BD1 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/GameState.swift"; sourceTree = "<group>"; };
+		7A53D822ED2329E1D4C2BDE3 /* Habit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Habit.swift"; sourceTree = "<group>"; };
+		7BEAB7071A918F237926F053 /* HealthQuestMetric.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/HealthQuestMetric.swift"; sourceTree = "<group>"; };
+		3E2F4826AD872BBFDE9EE078 /* JournalEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/JournalEntry.swift"; sourceTree = "<group>"; };
+		8C505309CDA1DB4A2C654724 /* MotivationalCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/MotivationalCard.swift"; sourceTree = "<group>"; };
+		E5FDE3B0B1B517B5E8D31A50 /* Program.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Program.swift"; sourceTree = "<group>"; };
+		E0161317BA4EC7590707E571 /* Quest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Quest.swift"; sourceTree = "<group>"; };
+		43ACBDFF5A187A0FE9126868 /* QuoteOfDay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/QuoteOfDay.swift"; sourceTree = "<group>"; };
+		DDA777405BB045250DE0276F /* SaveData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/SaveData.swift"; sourceTree = "<group>"; };
+		8F20E1DC04BC7F361F26A518 /* ToolState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/ToolState.swift"; sourceTree = "<group>"; };
+		4CE9AC6548302A845439F59D /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/UserProfile.swift"; sourceTree = "<group>"; };
+		5B2651E907BA9B253FD3EDFF /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/ReminderService.swift"; sourceTree = "<group>"; };
+		557256D86432835B17BD8D5E /* BookInsightCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Store/BookInsightCache.swift"; sourceTree = "<group>"; };
+		FF9DE7ED8CEB5C4163A6F84A /* BookTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Store/BookTools.swift"; sourceTree = "<group>"; };
+		38D095C8608BB608B30FE1FE /* HealthTraining.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Store/HealthTraining.swift"; sourceTree = "<group>"; };
+		D5412078A8FA89A4E313089C /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Store/Persistence.swift"; sourceTree = "<group>"; };
+		0A7973AD81575F7E62BE0DE5 /* ProgramBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Store/ProgramBuilder.swift"; sourceTree = "<group>"; };
+		D25F79809E30A397C84D4BC2 /* ProgramGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Store/ProgramGenerator.swift"; sourceTree = "<group>"; };
+		4F5296109049D0E012E90130 /* SeedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Store/SeedData.swift"; sourceTree = "<group>"; };
+		5653120B13E17AA98A4F468D /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Store/Store.swift"; sourceTree = "<group>"; };
+		48164BF2A023430EE8FF44D9 /* LifeResetRUWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LifeResetRUWidget.swift"; sourceTree = "<group>"; };
+		EC745C5FBA6B8276B62716C7 /* WidgetSnapshotShared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WidgetSnapshotShared.swift"; sourceTree = "<group>"; };
+		942AB3A38B121DD9224D5503 /* BookInsightCacheTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BookInsightCacheTests.swift"; sourceTree = "<group>"; };
+		401E70E9C1D57D97D642CDF9 /* BookLibraryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BookLibraryTests.swift"; sourceTree = "<group>"; };
+		261CE72163C2C7BB6A5B0BFB /* CalorieProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CalorieProviderTests.swift"; sourceTree = "<group>"; };
+		BAF2EFC30E89D279BCDE6EA6 /* GameEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GameEngineTests.swift"; sourceTree = "<group>"; };
+		7283DEFCDEF8551EBFE6AC8E /* HealthTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HealthTests.swift"; sourceTree = "<group>"; };
+		D1924D3AED566D72EE5E1728 /* ProgramGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProgramGeneratorTests.swift"; sourceTree = "<group>"; };
+		0B362809742E478044D2BF7F /* SaveDataTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SaveDataTests.swift"; sourceTree = "<group>"; };
+		6FB5789122479CEC1EBF8EEB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		AB875B352A0D7473AD2D6587 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		26D51CDA55C93DAE704749AB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		31CA4805636C3248FF6CA887 /* LifeResetRU.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "LifeResetRU.entitlements"; sourceTree = "<group>"; };
+		70F7B3DF5E613F2941F5A389 /* LifeResetRUWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "LifeResetRUWidget.entitlements"; sourceTree = "<group>"; };
+		49E84BE25AA620D210ED1A13 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		CD57E0640B257FBF07DA1393 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		0D1645EFAEA962871B4BE204 /* LifeResetRU */ = {
+			isa = PBXGroup;
+			children = (
+				5A2BF893E3FB999B80082829 /* DeepSeekBookService.swift */,
+				753A521AFFC778E20CF1B26E /* DeepSeekCalorieService.swift */,
+				99B003EA2486316848514FE6 /* KeychainStore.swift */,
+				A182964898777701B5DE5AF2 /* MetCalculator.swift */,
+				E3CC457CBCDD2A247BC2EF7B /* SpruConsultService.swift */,
+				0B4D6B4AC299E1E2BB530D36 /* AppPerformance.swift */,
+				4D53F348618376BD66DA741C /* AppRouter.swift */,
+				175D030BEBE3E010916456DF /* LifeResetRUApp.swift */,
+				3099791AD99CD8D8722D5931 /* RootView.swift */,
+				D4E9397D1A742FC71C67BC18 /* CardButton.swift */,
+				72DBBECC0472924B34DE77A4 /* ChoiceViews.swift */,
+				B9E9C63A2C263B8D685363E1 /* FormViews.swift */,
+				D448DAA21D22C994C5DEA892 /* PrimaryButton.swift */,
+				E8778ECDB2B62E1F99BC9302 /* ProgressRing.swift */,
+				1241025133FAE274BB4567A0 /* RadarChartView.swift */,
+				00685D359455B87CE6B8382E /* ShareSheet.swift */,
+				93A6127A0D4B968FB55B2169 /* Theme.swift */,
+				92F3611D8AF1D2D141E961E9 /* XPBarView.swift */,
+				09C2567D39DFA8DCBFEFC659 /* AttributeSystem.swift */,
+				47AA8FDF6102D9626C2F50B2 /* GameEngine.swift */,
+				B747362072F5471A4953FB6B /* HardMode.swift */,
+				CE86B2DAA48EB4D971A28BD4 /* LevelSystem.swift */,
+				20EE8986B0238B9112034248 /* AnalyticsView.swift */,
+				943FD8CFB1245A9040E13326 /* HealthView.swift */,
+				7B31A75C0E63AA2BC4C0223B /* HomeView.swift */,
+				BA5A684E105F65749A01FC52 /* OnboardingSteps.swift */,
+				5CFE52C1FCD84CAA1504184F /* OnboardingView.swift */,
+				241A115D855AD9397D31C958 /* ProfileView.swift */,
+				EDF902515E85059824BAA75C /* SettingsView.swift */,
+				FD0510A9E643B9562E3E9410 /* BookLibraryView.swift */,
+				B854D9A5E382B218F6855378 /* ToolsView.swift */,
+				899507C695C35F1E54DE04DF /* TrainingView.swift */,
+				BE6A58C3C658FFB85D6EBDAF /* WeekBoardView.swift */,
+				6FBF7DC674CEBA5AF70BD5AC /* AlarmyReportParser.swift */,
+				483B850A4664C5B80AFEE39C /* CalorieCalculator.swift */,
+				C3C587AEE968DD1F2DBD59BD /* HealthKitFeature.swift */,
+				241765C2F1257CDCE659F58A /* HealthKitService.swift */,
+				F787C14B69181472C5D2E191 /* HealthModels.swift */,
+				E4727FF854D8C4291B89C8ED /* SleepQualityScorer.swift */,
+				D5687CDA5B3E1A2690470A65 /* BookCatalog.swift */,
+				E800C4DBD66E708D440E7474 /* ClassicsBooks.swift */,
+				9C60636A96EA02B1FE5CC04B /* ClassicsExtra.swift */,
+				A458FAFFFB795C8AB15ED0E6 /* EconomyBooks.swift */,
+				71235A08E5B2943FE2C5602D /* EconomyExtra.swift */,
+				753B9052A8DF0168D1B269D0 /* PhilosophyBooks.swift */,
+				AFEE412300F63BB7AA158664 /* PhilosophyExtra.swift */,
+				675D66E82BACE6F44DD0B29C /* ProductivityBooks.swift */,
+				D7DC9E67EAAC6A71DAFBB27C /* ProductivityExtra.swift */,
+				C07DF5575EB3E374CB283E5E /* PsychologyBooks.swift */,
+				34C7E0D03038FA3943FF2E2E /* PsychologyExtra.swift */,
+				1E85583CC5187793D70EFA0B /* SelfDevelopmentBooks.swift */,
+				BBE5364667F2EFBEF66AB3E8 /* ExerciseSession.swift */,
+				8954BC7C47DC229244235BD1 /* GameState.swift */,
+				7A53D822ED2329E1D4C2BDE3 /* Habit.swift */,
+				7BEAB7071A918F237926F053 /* HealthQuestMetric.swift */,
+				3E2F4826AD872BBFDE9EE078 /* JournalEntry.swift */,
+				8C505309CDA1DB4A2C654724 /* MotivationalCard.swift */,
+				E5FDE3B0B1B517B5E8D31A50 /* Program.swift */,
+				E0161317BA4EC7590707E571 /* Quest.swift */,
+				43ACBDFF5A187A0FE9126868 /* QuoteOfDay.swift */,
+				DDA777405BB045250DE0276F /* SaveData.swift */,
+				8F20E1DC04BC7F361F26A518 /* ToolState.swift */,
+				4CE9AC6548302A845439F59D /* UserProfile.swift */,
+				5B2651E907BA9B253FD3EDFF /* ReminderService.swift */,
+				557256D86432835B17BD8D5E /* BookInsightCache.swift */,
+				FF9DE7ED8CEB5C4163A6F84A /* BookTools.swift */,
+				38D095C8608BB608B30FE1FE /* HealthTraining.swift */,
+				D5412078A8FA89A4E313089C /* Persistence.swift */,
+				0A7973AD81575F7E62BE0DE5 /* ProgramBuilder.swift */,
+				D25F79809E30A397C84D4BC2 /* ProgramGenerator.swift */,
+				4F5296109049D0E012E90130 /* SeedData.swift */,
+				5653120B13E17AA98A4F468D /* Store.swift */,
+				6FB5789122479CEC1EBF8EEB /* Info.plist */,
+				31CA4805636C3248FF6CA887 /* LifeResetRU.entitlements */,
+				49E84BE25AA620D210ED1A13 /* Assets.xcassets */,
+			);
+			path = "LifeResetRU";
+			name = LifeResetRU;
+			sourceTree = "<group>";
+		};
+		0F806756F7D54D4BE3BB9149 /* LifeResetRUWidget */ = {
+			isa = PBXGroup;
+			children = (
+				48164BF2A023430EE8FF44D9 /* LifeResetRUWidget.swift */,
+				EC745C5FBA6B8276B62716C7 /* WidgetSnapshotShared.swift */,
+				AB875B352A0D7473AD2D6587 /* Info.plist */,
+				70F7B3DF5E613F2941F5A389 /* LifeResetRUWidget.entitlements */,
+				CD57E0640B257FBF07DA1393 /* Assets.xcassets */,
+			);
+			path = "LifeResetRUWidget";
+			name = LifeResetRUWidget;
+			sourceTree = "<group>";
+		};
+		2E0E2CD44F303A1CEF0199AC /* LifeResetRUTests */ = {
+			isa = PBXGroup;
+			children = (
+				942AB3A38B121DD9224D5503 /* BookInsightCacheTests.swift */,
+				401E70E9C1D57D97D642CDF9 /* BookLibraryTests.swift */,
+				261CE72163C2C7BB6A5B0BFB /* CalorieProviderTests.swift */,
+				BAF2EFC30E89D279BCDE6EA6 /* GameEngineTests.swift */,
+				7283DEFCDEF8551EBFE6AC8E /* HealthTests.swift */,
+				D1924D3AED566D72EE5E1728 /* ProgramGeneratorTests.swift */,
+				0B362809742E478044D2BF7F /* SaveDataTests.swift */,
+				26D51CDA55C93DAE704749AB /* Info.plist */,
+			);
+			path = "LifeResetRUTests";
+			name = LifeResetRUTests;
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B6CDB6E5D160E013280D3C68 /* LifeResetRU.app */,
+				4C47665D1BA4105DF9684DC4 /* LifeResetRUWidget.appex */,
+				E02A90D9643568EA39115CFB /* LifeResetRUTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B6CDB6E5D160E013280D3C68 /* LifeResetRU.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "LifeResetRU.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C47665D1BA4105DF9684DC4 /* LifeResetRUWidget.appex */ = {isa = PBXFileReference; explicitFileType = wrapper.app-extension; includeInIndex = 0; path = "LifeResetRUWidget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E02A90D9643568EA39115CFB /* LifeResetRUTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "LifeResetRUTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DF891E785808226D241F246E = {
+			isa = PBXGroup;
+			children = (
+				0D1645EFAEA962871B4BE204 /* LifeResetRU */,
+				0F806756F7D54D4BE3BB9149 /* LifeResetRUWidget */,
+				2E0E2CD44F303A1CEF0199AC /* LifeResetRUTests */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		076EF24499FE9E7E74B7FDF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1300B962B01EEE7DCE431D5 /* DeepSeekBookService.swift in Sources */,
+				76348AEF3794A937A431A00E /* DeepSeekCalorieService.swift in Sources */,
+				707828020484EC9BE922FC67 /* KeychainStore.swift in Sources */,
+				B65FCB6312630BB1DDCCACD7 /* MetCalculator.swift in Sources */,
+				0BB89A2E88BE107D861F7B38 /* SpruConsultService.swift in Sources */,
+				069E9372C89EA4A196EA0EF4 /* AppPerformance.swift in Sources */,
+				156C82C4735EB043DC866E02 /* AppRouter.swift in Sources */,
+				791392F4CD5D2C739299DCEA /* LifeResetRUApp.swift in Sources */,
+				7127675F968ADAE3FF5A09A0 /* RootView.swift in Sources */,
+				74913DC0D5B4012E0C3D2E76 /* CardButton.swift in Sources */,
+				C841F638D9A14D1997B616C0 /* ChoiceViews.swift in Sources */,
+				0EEB516FB1D46DC6AC5CDDD4 /* FormViews.swift in Sources */,
+				50B26B959DDFA98D5287284B /* PrimaryButton.swift in Sources */,
+				D93A863ECE08F967BD23FF7D /* ProgressRing.swift in Sources */,
+				2C0B03F44060F4D7F5F47F14 /* RadarChartView.swift in Sources */,
+				FB88D28AF39CA98E2D6BBB86 /* ShareSheet.swift in Sources */,
+				850AE943D925E1F071005F36 /* Theme.swift in Sources */,
+				E36EADD7FB552B862B410F50 /* XPBarView.swift in Sources */,
+				DBB7CB7C17CE9D1E6A2278C2 /* AttributeSystem.swift in Sources */,
+				F09D5791198DB3C1FE779E76 /* GameEngine.swift in Sources */,
+				AB9813801C4893B91D645916 /* HardMode.swift in Sources */,
+				9FA268D7CC0C6CD4271D570E /* LevelSystem.swift in Sources */,
+				C44AC32ABDF352B2C67EA388 /* AnalyticsView.swift in Sources */,
+				54AA04713B6E2034677667A2 /* HealthView.swift in Sources */,
+				AF3AB767E7E9B8B5D69C9525 /* HomeView.swift in Sources */,
+				846F04F44D8D3D16943E5F24 /* OnboardingSteps.swift in Sources */,
+				A451C0B9CF262D87A879C47A /* OnboardingView.swift in Sources */,
+				906F5951DF7F320E98F00A77 /* ProfileView.swift in Sources */,
+				5A6D5C2A30431E92AC6A365C /* SettingsView.swift in Sources */,
+				710582BF03539E26F3ACF980 /* BookLibraryView.swift in Sources */,
+				5CC4AD38B3950CD982A234CE /* ToolsView.swift in Sources */,
+				6BCE7E939BC5C43C3EAEC671 /* TrainingView.swift in Sources */,
+				5FAC5C7204D843891410B794 /* WeekBoardView.swift in Sources */,
+				AFD8FB2309C358B816445367 /* AlarmyReportParser.swift in Sources */,
+				68212083DB86147F93FCFBB1 /* CalorieCalculator.swift in Sources */,
+				32F9E89D4DDAE3AB99DE18EA /* HealthKitFeature.swift in Sources */,
+				68FE6920D96F687C1511AD39 /* HealthKitService.swift in Sources */,
+				192A8F37BAE41E67C9FE7F11 /* HealthModels.swift in Sources */,
+				86377EFA4ECFDFB84DD81416 /* SleepQualityScorer.swift in Sources */,
+				7F9EC4AAB65B72321F605688 /* BookCatalog.swift in Sources */,
+				26F1604D9A27B102E3ABDCC1 /* ClassicsBooks.swift in Sources */,
+				5287AA066C73274DD9312CE9 /* ClassicsExtra.swift in Sources */,
+				F48C1B2F0616E9AB1499ED22 /* EconomyBooks.swift in Sources */,
+				D333687F09E4749A47A657AD /* EconomyExtra.swift in Sources */,
+				AD28196CE9766583433F7E04 /* PhilosophyBooks.swift in Sources */,
+				7ABCC312B83CE6BDA82D9F5C /* PhilosophyExtra.swift in Sources */,
+				D3221A8C00A8C272C528B922 /* ProductivityBooks.swift in Sources */,
+				2C961A9BE176CE096F05B869 /* ProductivityExtra.swift in Sources */,
+				060902E28658CB7C8F99498B /* PsychologyBooks.swift in Sources */,
+				4EBF39A60B4B302659C8262A /* PsychologyExtra.swift in Sources */,
+				7835C30C8B21FBFF46F6697B /* SelfDevelopmentBooks.swift in Sources */,
+				BC98F086DD01D31B08EFD910 /* ExerciseSession.swift in Sources */,
+				FB6B1F9BC9DD85D123C76BF4 /* GameState.swift in Sources */,
+				2BE06B8BFAD4C7B1218B5F2D /* Habit.swift in Sources */,
+				93021EE96621FD76540CA362 /* HealthQuestMetric.swift in Sources */,
+				C42FA51198765D76DA41A603 /* JournalEntry.swift in Sources */,
+				AFA53D961D28EF93D7CB50DF /* MotivationalCard.swift in Sources */,
+				A12906D66ACE74AAEF207C25 /* Program.swift in Sources */,
+				BF2F3E2B8403808FC27A8C20 /* Quest.swift in Sources */,
+				107F17452996CE9B55D43B37 /* QuoteOfDay.swift in Sources */,
+				6ADDC380C056EDA7B6455ABA /* SaveData.swift in Sources */,
+				82FF5C222976C57292EB7F51 /* ToolState.swift in Sources */,
+				2D20F4CCD700C5B0C2BB3018 /* UserProfile.swift in Sources */,
+				CDF888B237759F8BD28E9939 /* ReminderService.swift in Sources */,
+				424B1C008ECF40C4263C9BF5 /* BookInsightCache.swift in Sources */,
+				71F97BFCD4BF8B298D0C61A6 /* BookTools.swift in Sources */,
+				F3A5D89FDA61CCB3422A8C6E /* HealthTraining.swift in Sources */,
+				3E15E97DA07D9B13096DEEF2 /* Persistence.swift in Sources */,
+				7EA0055A4B105672FC5A6767 /* ProgramBuilder.swift in Sources */,
+				3A534BCCA3234AEF31F145C4 /* ProgramGenerator.swift in Sources */,
+				B9F4FA30E780E3C4305A38BC /* SeedData.swift in Sources */,
+				42DF2EC649D1BBDBA32F70B0 /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1480DF4C86996B3B03A45BB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0220F2745AD209BAC8955EE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 49E84BE25AA620D210ED1A13 /* Assets.xcassets */; };
+		E2B2178634087A549594F7EB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0220F2745AD209BAC8955EE /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E7045A7461E9B781FC63DFD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABF6F5B3B245A61D037FD446 /* LifeResetRUWidget.swift in Sources */,
+				C638F35F9199F42C1A75C604 /* WidgetSnapshotShared.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0B05721728D84ADFE46617D2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1187D51884037AC0D78E81CC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CD57E0640B257FBF07DA1393 /* Assets.xcassets */; };
+		7C2E613A59B04E23DCF59FCD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1187D51884037AC0D78E81CC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D50000DBDB41F67B67C0B512 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				67C7796C11366293B5A8D3C1 /* BookInsightCacheTests.swift in Sources */,
+				46C0C7B7F6FE60FF2369D6A6 /* BookLibraryTests.swift in Sources */,
+				185EA2CCE34B44BC53EBC3C9 /* CalorieProviderTests.swift in Sources */,
+				B485F27E0BFF080A0FCA400C /* GameEngineTests.swift in Sources */,
+				2DF94000D6595737A2A6A7A6 /* HealthTests.swift in Sources */,
+				A40A6C6AD5473E5DB63B47EA /* ProgramGeneratorTests.swift in Sources */,
+				1C85BC19A2A18862F8077F7C /* SaveDataTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C19F1325169A357DAA246AF7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		97C2E9DF6B028C81937DF547 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4ACC808B16714160CD1FC287 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = "NO";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				ENABLE_STRICT_OBJC_MSGSEND = "YES";
+				GCC_C_LANGUAGE_STANDARD = "gnu17";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SDKROOT = "iphoneos";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTS_MACCATALYST = "NO";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				ENABLE_TESTABILITY = "YES";
+				GCC_OPTIMIZATION_LEVEL = "0";
+				ONLY_ACTIVE_ARCH = "YES";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				GCC_PREPROCESSOR_DEFINITIONS = "\"DEBUG=1\" \"$(inherited)\"";
+				MTL_ENABLE_DEBUG_INFO = "INCLUDE_SOURCE";
+			};
+			name = Debug;
+		};
+		96B7C8C09CC8167AB4A469AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = "NO";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				ENABLE_STRICT_OBJC_MSGSEND = "YES";
+				GCC_C_LANGUAGE_STANDARD = "gnu17";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SDKROOT = "iphoneos";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTS_MACCATALYST = "NO";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				DEBUG_INFORMATION_FORMAT = "\"dwarf-with-dsym\"";
+				ENABLE_NS_ASSERTIONS = "NO";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = "YES";
+			};
+			name = Release;
+		};
+		6A7D3AC9383C21BBC70C93AD /* HealthKit */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = "NO";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				ENABLE_STRICT_OBJC_MSGSEND = "YES";
+				GCC_C_LANGUAGE_STANDARD = "gnu17";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SDKROOT = "iphoneos";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTS_MACCATALYST = "NO";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				ENABLE_TESTABILITY = "YES";
+				GCC_OPTIMIZATION_LEVEL = "0";
+				ONLY_ACTIVE_ARCH = "YES";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "\"HEALTHKIT_ENABLED\" \"DEBUG\"";
+			};
+			name = HealthKit;
+		};
+		64B2D7141C316D0C99562344 /* Build configuration list for PBXProject */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4ACC808B16714160CD1FC287 /* Debug */,
+				96B7C8C09CC8167AB4A469AC /* Release */,
+				6A7D3AC9383C21BBC70C93AD /* HealthKit */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		21093CF51F69175C277AE581 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "\"$(TARGET_NAME)\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.lifereset.app";
+				INFOPLIST_FILE = "LifeResetRU/Info.plist";
+				GENERATE_INFOPLIST_FILE = "NO";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "1.0";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				TARGETED_DEVICE_FAMILY = "1";
+				ENABLE_PREVIEWS = "YES";
+				LD_RUNPATH_SEARCH_PATHS = "\"$(inherited) @executable_path/Frameworks\"";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				ONLY_ACTIVE_ARCH = "YES";
+			};
+			name = Debug;
+		};
+		FC6E4555380B8A3668B62811 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "\"$(TARGET_NAME)\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.lifereset.app";
+				INFOPLIST_FILE = "LifeResetRU/Info.plist";
+				GENERATE_INFOPLIST_FILE = "NO";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "1.0";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				TARGETED_DEVICE_FAMILY = "1";
+				ENABLE_PREVIEWS = "YES";
+				LD_RUNPATH_SEARCH_PATHS = "\"$(inherited) @executable_path/Frameworks\"";
+				CODE_SIGN_ENTITLEMENTS = "";
+			};
+			name = Release;
+		};
+		F2D268AFC5FCB9419780A87C /* HealthKit */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "\"$(TARGET_NAME)\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.lifereset.app";
+				INFOPLIST_FILE = "LifeResetRU/Info.plist";
+				GENERATE_INFOPLIST_FILE = "NO";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "1.0";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				TARGETED_DEVICE_FAMILY = "1";
+				ENABLE_PREVIEWS = "YES";
+				LD_RUNPATH_SEARCH_PATHS = "\"$(inherited) @executable_path/Frameworks\"";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "\"HEALTHKIT_ENABLED\"";
+				CODE_SIGN_ENTITLEMENTS = "LifeResetRU/LifeResetRU.entitlements";
+			};
+			name = HealthKit;
+		};
+		2E5BA61A04FF55B650FCB4F6 /* Build configuration list for LifeResetRU */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				21093CF51F69175C277AE581 /* Debug */,
+				FC6E4555380B8A3668B62811 /* Release */,
+				F2D268AFC5FCB9419780A87C /* HealthKit */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ABB876609082ADC82D137070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "\"$(TARGET_NAME)\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.lifereset.app.widget";
+				INFOPLIST_FILE = "LifeResetRUWidget/Info.plist";
+				GENERATE_INFOPLIST_FILE = "NO";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "1.0";
+				CODE_SIGN_STYLE = "Automatic";
+				SKIP_INSTALL = "YES";
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+				TARGETED_DEVICE_FAMILY = "1";
+				LD_RUNPATH_SEARCH_PATHS = "\"$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks\"";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				ONLY_ACTIVE_ARCH = "YES";
+			};
+			name = Debug;
+		};
+		578AF5DF03FC2AEC8178DCB1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "\"$(TARGET_NAME)\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.lifereset.app.widget";
+				INFOPLIST_FILE = "LifeResetRUWidget/Info.plist";
+				GENERATE_INFOPLIST_FILE = "NO";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "1.0";
+				CODE_SIGN_STYLE = "Automatic";
+				SKIP_INSTALL = "YES";
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+				TARGETED_DEVICE_FAMILY = "1";
+				LD_RUNPATH_SEARCH_PATHS = "\"$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks\"";
+				CODE_SIGN_ENTITLEMENTS = "";
+			};
+			name = Release;
+		};
+		5D3875C7A31C817FBEF605F2 /* HealthKit */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "\"$(TARGET_NAME)\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.lifereset.app.widget";
+				INFOPLIST_FILE = "LifeResetRUWidget/Info.plist";
+				GENERATE_INFOPLIST_FILE = "NO";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "1.0";
+				CODE_SIGN_STYLE = "Automatic";
+				SKIP_INSTALL = "YES";
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+				TARGETED_DEVICE_FAMILY = "1";
+				LD_RUNPATH_SEARCH_PATHS = "\"$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks\"";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "\"HEALTHKIT_ENABLED\"";
+				CODE_SIGN_ENTITLEMENTS = "LifeResetRUWidget/LifeResetRUWidget.entitlements";
+			};
+			name = HealthKit;
+		};
+		95443C16F8F8EA16DDBD8C15 /* Build configuration list for LifeResetRUWidget */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABB876609082ADC82D137070 /* Debug */,
+				578AF5DF03FC2AEC8178DCB1 /* Release */,
+				5D3875C7A31C817FBEF605F2 /* HealthKit */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D733999DE68E2AF767634834 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "\"$(TARGET_NAME)\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.lifereset.app.tests";
+				INFOPLIST_FILE = "LifeResetRUTests/Info.plist";
+				GENERATE_INFOPLIST_FILE = "NO";
+				BUNDLE_LOADER = "\"$(TEST_HOST)\"";
+				TEST_HOST = "\"$(BUILT_PRODUCTS_DIR)/LifeResetRU.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LifeResetRU\"";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_EMIT_LOC_STRINGS = "NO";
+				LD_RUNPATH_SEARCH_PATHS = "\"$(inherited) @executable_path/Frameworks @loader_path/Frameworks\"";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				ONLY_ACTIVE_ARCH = "YES";
+			};
+			name = Debug;
+		};
+		18582205D5B3997CEFE983F2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "\"$(TARGET_NAME)\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.lifereset.app.tests";
+				INFOPLIST_FILE = "LifeResetRUTests/Info.plist";
+				GENERATE_INFOPLIST_FILE = "NO";
+				BUNDLE_LOADER = "\"$(TEST_HOST)\"";
+				TEST_HOST = "\"$(BUILT_PRODUCTS_DIR)/LifeResetRU.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LifeResetRU\"";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_EMIT_LOC_STRINGS = "NO";
+				LD_RUNPATH_SEARCH_PATHS = "\"$(inherited) @executable_path/Frameworks @loader_path/Frameworks\"";
+			};
+			name = Release;
+		};
+		22DCEF26DCE7D6F3D96F06F6 /* HealthKit */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "\"$(TARGET_NAME)\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "ru.lifereset.app.tests";
+				INFOPLIST_FILE = "LifeResetRUTests/Info.plist";
+				GENERATE_INFOPLIST_FILE = "NO";
+				BUNDLE_LOADER = "\"$(TEST_HOST)\"";
+				TEST_HOST = "\"$(BUILT_PRODUCTS_DIR)/LifeResetRU.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LifeResetRU\"";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_EMIT_LOC_STRINGS = "NO";
+				LD_RUNPATH_SEARCH_PATHS = "\"$(inherited) @executable_path/Frameworks @loader_path/Frameworks\"";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "\"HEALTHKIT_ENABLED\"";
+			};
+			name = HealthKit;
+		};
+		5C3148141E70AC496681C4F8 /* Build configuration list for LifeResetRUTests */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D733999DE68E2AF767634834 /* Debug */,
+				18582205D5B3997CEFE983F2 /* Release */,
+				22DCEF26DCE7D6F3D96F06F6 /* HealthKit */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		29C7B681C8D62CBAC94D51C0 /* LifeResetRU */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E5BA61A04FF55B650FCB4F6 /* Build configuration list */;
+			buildPhases = (
+				FAAC5FB56359E51BB87B5F0C /* Embed App Extensions */,
+				076EF24499FE9E7E74B7FDF9 /* 076EF24499FE9E7E74B7FDF9 */,
+				C1480DF4C86996B3B03A45BB /* C1480DF4C86996B3B03A45BB */,
+				E2B2178634087A549594F7EB /* E2B2178634087A549594F7EB */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A4C80477431259D93FE11E57 /* PBXTargetDependency */,
+			);
+			name = LifeResetRU;
+			productName = LifeResetRU;
+			productReference = B6CDB6E5D160E013280D3C68 /* LifeResetRU.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A5A0AA9F4FB5BC8D9254438A /* LifeResetRUWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 95443C16F8F8EA16DDBD8C15 /* Build configuration list */;
+			buildPhases = (
+				7E7045A7461E9B781FC63DFD /* 7E7045A7461E9B781FC63DFD */,
+				0B05721728D84ADFE46617D2 /* 0B05721728D84ADFE46617D2 */,
+				7C2E613A59B04E23DCF59FCD /* 7C2E613A59B04E23DCF59FCD */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LifeResetRUWidget;
+			productName = LifeResetRUWidget;
+			productReference = 4C47665D1BA4105DF9684DC4 /* LifeResetRUWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		7EC8F98B7A265120217712DE /* LifeResetRUTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5C3148141E70AC496681C4F8 /* Build configuration list */;
+			buildPhases = (
+				D50000DBDB41F67B67C0B512 /* D50000DBDB41F67B67C0B512 */,
+				C19F1325169A357DAA246AF7 /* C19F1325169A357DAA246AF7 */,
+				97C2E9DF6B028C81937DF547 /* 97C2E9DF6B028C81937DF547 */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D2F9C6ACC3CFD758A2AF1D96 /* PBXTargetDependency */,
+			);
+			name = LifeResetRUTests;
+			productName = LifeResetRUTests;
+			productReference = E02A90D9643568EA39115CFB /* LifeResetRUTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		0DD22CB6C2E8E29B0AF6C12D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A5A0AA9F4FB5BC8D9254438A;
+			remoteInfo = LifeResetRUWidget;
+		};
+		A4C80477431259D93FE11E57 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A5A0AA9F4FB5BC8D9254438A /* LifeResetRUWidget */;
+			targetProxy = 0DD22CB6C2E8E29B0AF6C12D /* PBXContainerItemProxy */;
+		};
+		6890171B7E2F6845A383406F /* LifeResetRUWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 4C47665D1BA4105DF9684DC4 /* LifeResetRUWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FAAC5FB56359E51BB87B5F0C /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6890171B7E2F6845A383406F /* LifeResetRUWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D36D33020B6BB89396BD1B34 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 29C7B681C8D62CBAC94D51C0;
+			remoteInfo = LifeResetRU;
+		};
+		D2F9C6ACC3CFD758A2AF1D96 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 29C7B681C8D62CBAC94D51C0 /* LifeResetRU */;
+			targetProxy = D36D33020B6BB89396BD1B34 /* PBXContainerItemProxy */;
+		};
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					29C7B681C8D62CBAC94D51C0 = {CreatedOnToolsVersion = 16.0; };
+					A5A0AA9F4FB5BC8D9254438A = {CreatedOnToolsVersion = 16.0; };
+					7EC8F98B7A265120217712DE = {CreatedOnToolsVersion = 16.0; };
+				};
+			};
+			buildConfigurationList = 64B2D7141C316D0C99562344 /* Build configuration list */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				Base,
+			);
+			mainGroup = DF891E785808226D241F246E;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				29C7B681C8D62CBAC94D51C0 /* LifeResetRU */,
+				A5A0AA9F4FB5BC8D9254438A /* LifeResetRUWidget */,
+				7EC8F98B7A265120217712DE /* LifeResetRUTests */,
+			);
+		};
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

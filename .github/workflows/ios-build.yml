@@ -1,0 +1,100 @@
+name: Сборка iOS (unsigned .ipa)
+
+# Сборка проекта Rise / LifeResetRU на macOS-раннере GitHub Actions.
+#
+# Результат — НЕподписанный .ipa: его можно поставить на iPhone
+# через Sideloadly или AltStore своим бесплатным Apple ID.
+# Полная подпись требует платного аккаунта разработчика и секретов,
+# поэтому шаг подписи в этом workflow намеренно отсутствует.
+#
+# Как получить артефакт:
+#   1. Открыть вкладку «Actions» в репозитории.
+#   2. Запустить workflow «Сборка iOS (unsigned .ipa)» → Run workflow.
+#   3. Скачать артефакт «Rise-unsigned-ipa» из запуска.
+#   4. Внутри: Rise-unsigned.ipa и build.log (лог сборки).
+#   5. Установить полученный .ipa через Sideloadly или AltStore.
+#
+# Бесплатная подпись Apple живёт 7 дней — потом приложение нужно переподписать.
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  build:
+    name: unsigned ipa
+    runs-on: macos-14
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: |
+          xcodebuild -version
+          xcode-select -p
+          swift --version || true
+
+      - name: List project targets and schemes
+        run: |
+          xcodebuild -list -project LifeResetRU.xcodeproj
+
+      - name: Build Rise (unsigned)
+        # Лог всегда остаётся в файле build.log — он уедет в артефакт
+        # даже если сборка упала (шаг Upload build log с if: always()).
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project LifeResetRU.xcodeproj \
+            -scheme LifeResetRU \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_ENTITLEMENTS="" \
+            DEVELOPMENT_TEAM="" \
+            PROVISIONING_PROFILE_SPECIFIER="" \
+            ENABLE_BITCODE=NO \
+            ONLY_ACTIVE_ARCH=NO \
+            build 2>&1 | tee build.log
+
+      - name: Collect the .app
+        run: |
+          set -euo pipefail
+          APP_PATH=$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          echo "APP_PATH=$APP_PATH"
+          test -n "$APP_PATH"
+          rm -rf payload
+          mkdir -p payload
+          cp -R "$APP_PATH" payload/Rise.app
+          # Виджет должен лежать внутри приложения в PlugIns/
+          ls -la payload/Rise.app/PlugIns || echo "ВНИМАНИЕ: папки PlugIns нет"
+
+      - name: Pack unsigned .ipa
+        run: |
+          set -euo pipefail
+          # .ipa — это zip с корнем Payload/
+          zip -qry Rise-unsigned.ipa Payload
+          ls -lh Rise-unsigned.ipa
+          unzip -l Rise-unsigned.ipa | head -n 30
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Rise-unsigned-ipa
+          path: Rise-unsigned.ipa
+          if-no-files-found: error
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
+          if-no-files-found: warn
