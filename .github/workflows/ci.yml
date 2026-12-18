@@ -34,7 +34,7 @@ jobs:
 
   rise-core-macos:
     name: RiseCore (macOS, swift test)
-    runs-on: macos-15
+    runs-on: macos-13
     steps:
       - name: Checkout
         uses: actions/checkout@v4
