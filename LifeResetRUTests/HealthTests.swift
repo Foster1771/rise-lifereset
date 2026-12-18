@@ -94,10 +94,10 @@ final class HealthTests: XCTestCase {
         Light sleep: 3h 30m
         """
         let result = AlarmyReportParser.parse(text)
-        XCTAssertEqual(result.stages[.awake], 25, accuracy: 0.001)
-        XCTAssertEqual(result.stages[.deep], 80, accuracy: 0.001)
-        XCTAssertEqual(result.stages[.rem], 45, accuracy: 0.001)
-        XCTAssertEqual(result.stages[.core], 210, accuracy: 0.001)
+        XCTAssertEqual(XCTUnwrap(result.stages[.awake]), 25, accuracy: 0.001)
+        XCTAssertEqual(XCTUnwrap(result.stages[.deep]), 80, accuracy: 0.001)
+        XCTAssertEqual(XCTUnwrap(result.stages[.rem]), 45, accuracy: 0.001)
+        XCTAssertEqual(XCTUnwrap(result.stages[.core]), 210, accuracy: 0.001)
         XCTAssertTrue(result.hasData)
     }
 
@@ -108,7 +108,7 @@ final class HealthTests: XCTestCase {
         """
         let result = AlarmyReportParser.parse(text)
         XCTAssertEqual(result.qualityScore, 82)
-        XCTAssertEqual(result.totalSleepMinutes, 435, accuracy: 0.001)
+        XCTAssertEqual(XCTUnwrap(result.totalSleepMinutes), 435, accuracy: 0.001)
     }
 
     func testAlarmyParserIgnoresUnknownLines() {
@@ -118,7 +118,7 @@ final class HealthTests: XCTestCase {
         Another unknown line
         """
         let result = AlarmyReportParser.parse(text)
-        XCTAssertEqual(result.stages[.deep], 40, accuracy: 0.001)
+        XCTAssertEqual(XCTUnwrap(result.stages[.deep]), 40, accuracy: 0.001)
         XCTAssertEqual(result.unrecognizedLines.count, 2)
     }
 
@@ -130,7 +130,7 @@ final class HealthTests: XCTestCase {
         let result = AlarmyReportParser.parse(text)
         // Русская строка не попадает в qualityScore и отбрасывается явно.
         XCTAssertNil(result.qualityScore)
-        XCTAssertEqual(result.stages[.deep], 40, accuracy: 0.001)
+        XCTAssertEqual(XCTUnwrap(result.stages[.deep]), 40, accuracy: 0.001)
         XCTAssertTrue(result.hasUnsupportedLanguage)
         XCTAssertEqual(result.unsupportedLanguageLines.count, 1)
         XCTAssertFalse(result.unrecognizedLines.contains("Сон так себе"))
