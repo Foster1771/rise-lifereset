@@ -103,7 +103,12 @@ enum Persistence {
         formatter.dateFormat = "yyyy-MM-dd"
         formatter.locale = Locale(identifier: "en_US_POSIX")
         for session in sessions.sorted(by: { $0.date > $1.date }) {
-            let title = session.exercise.replacingOccurrences(of: ",", with: " ")
+            // Запятая в названии ломает CSV-колонки — заменяем на пробел
+            // и схлопываем повторы, чтобы «Бег, утром» стало «Бег утром».
+            let title = session.exercise
+                .replacingOccurrences(of: ",", with: " ")
+                .split(separator: " ", omittingEmptySubsequences: true)
+                .joined(separator: " ")
             let intensity = session.intensity.rawValue
             let calories = session.calories.map { String(format: "%.1f", $0) } ?? ""
             let met = session.metValue.map { String(format: "%.1f", $0) } ?? ""

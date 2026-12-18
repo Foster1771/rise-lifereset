@@ -124,7 +124,8 @@ final class GameEngineTests: XCTestCase {
         // Множитель считается по серии ПОСЛЕ выполнения дня: на 7-м дне серия 7.
         XCTAssertEqual(GameEngine.streakAfterCompletion(completedDays: [1, 2, 3, 4, 5, 6], day: 7), 7)
         XCTAssertEqual(GameEngine.streakAfterCompletion(completedDays: [1, 2, 3, 4, 5], day: 6), 6)
-        XCTAssertEqual(GameEngine.streakAfterCompletion(completedDays: [1, 2, 3, 4, 5, 6], day: 8), 0)
+        // Разрыв (день 7 пропущен): после выполнения дня 8 серия начинается заново — 1.
+        XCTAssertEqual(GameEngine.streakAfterCompletion(completedDays: [1, 2, 3, 4, 5, 6], day: 8), 1)
     }
 
     func testWeekCompletionHelper() {
