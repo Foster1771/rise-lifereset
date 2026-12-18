@@ -14,13 +14,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Install Swift
-        uses: swift-actions/setup-swift@v2
-        with:
-          swift-version: "5.9"
-
       - name: Show toolchain
         run: swift --version
+
 
       - name: Подготовить симлинки пакета RiseCore
         run: python3 Tools/make_rise_core.py
@@ -38,15 +34,10 @@ jobs:
 
   rise-core-macos:
     name: RiseCore (macOS, swift test)
-    runs-on: macos-latest
+    runs-on: macos-15
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
-      - name: Установить Swift
-        uses: swift-actions/setup-swift@v2
-        with:
-          swift-version: "5.9"
 
       - name: Подготовить симлинки пакета RiseCore
         run: python3 Tools/make_rise_core.py
