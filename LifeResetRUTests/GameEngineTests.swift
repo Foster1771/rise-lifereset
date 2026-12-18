@@ -8,7 +8,7 @@ import XCTest
 /// Тесты игровой механики: XP, уровни, серии, жёсткий режим.
 final class GameEngineTests: XCTestCase {
 
-    private func makeHabit(intensity: Intensity = .medium, category: HabitCategory = .discipline) -> Habit {
+    private func makeHabit(intensity: Intensity = .medium, category: HabitCategory = .study) -> Habit {
         var habit = Habit()
         habit.title = "Тестовая привычка"
         habit.category = category
